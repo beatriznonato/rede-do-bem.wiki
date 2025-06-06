@@ -1,5 +1,3 @@
-# 🛡 Branch Protection
-
 The `main` branch is protected to ensure codebase integrity.
 
 ## 🪄 Enabled Rules

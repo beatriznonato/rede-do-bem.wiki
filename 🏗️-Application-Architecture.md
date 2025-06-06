@@ -44,4 +44,4 @@ src/
 * Firebase (Auth, Firestore)
 * Progressive Web App (PWA) standards
 * OpenWeatherMap API for weather alerts
-* ViaCEP API for zipcode
+* ViaCEP API for autofill of address information

@@ -60,9 +60,9 @@ Before running the app, make sure you activate both Authentication and Firestore
 
 Add Email/Password as a sign-in method:
 
-<img height="250" alt="Screenshot 2025-06-06 at 22 14 06" src="https://github.com/user-attachments/assets/c8c51104-844d-4b5e-bec8-7dcedcd34a06" />
+<img height="220" alt="Screenshot 2025-06-06 at 22 14 06" src="https://github.com/user-attachments/assets/c8c51104-844d-4b5e-bec8-7dcedcd34a06" />
 
-<img height="250" alt="Screenshot 2025-06-06 at 22 14 51" src="https://github.com/user-attachments/assets/05283d6b-f1a2-4324-9992-1467e4055ba9" />
+<img height="220" alt="Screenshot 2025-06-06 at 22 14 51" src="https://github.com/user-attachments/assets/05283d6b-f1a2-4324-9992-1467e4055ba9" />
 
 <br></br>
 
@@ -86,9 +86,9 @@ For now, leave the security rules as they are. You’ll update them later, see t
 
 Click Start collection and name the collection users.
 
-<img width="350" alt="Screenshot 2025-06-06 at 22 19 32" src="https://github.com/user-attachments/assets/bf5f0b55-5a09-45e5-ae61-572d4e2afed0" />
+<img width="380" alt="Screenshot 2025-06-06 at 22 19 32" src="https://github.com/user-attachments/assets/bf5f0b55-5a09-45e5-ae61-572d4e2afed0" />
 
-<img width="350" alt="Screenshot 2025-06-06 at 22 20 20" src="https://github.com/user-attachments/assets/89033a0f-4c09-418a-a987-e4acdcd878a8" />
+<img width="380" alt="Screenshot 2025-06-06 at 22 20 20" src="https://github.com/user-attachments/assets/89033a0f-4c09-418a-a987-e4acdcd878a8" />
 
 <br></br>
 

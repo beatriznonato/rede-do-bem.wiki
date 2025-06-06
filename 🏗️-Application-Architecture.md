@@ -37,3 +37,10 @@ src/
 - Use of custom hooks  
 - Folders organized by domain responsibility  
 - Accessible and responsive components  
+
+💻 Key Technologies
+
+* React 18 (with hooks)
+* Firebase (Auth, Firestore)
+* Progressive Web App (PWA) standards
+* OpenWeatherMap API for weather alerts

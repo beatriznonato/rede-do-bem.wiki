@@ -1,5 +1,3 @@
-# 🏗️ Application Architecture
-
 The project architecture was designed to be modular, scalable and easy to maintain.
 
 ## 📁 Folder Structure

@@ -1,5 +1,3 @@
-# 🤖 CI/CD with GitHub Actions
-
 This project uses GitHub Actions to automate build, test, and validation processes for every pull request.
 
 ## 🔄 Automated Workflow

@@ -95,7 +95,7 @@ Click Start collection and name the collection users.
 And that’s it! You’re good to go! 🎉
 
 
-## 🔐 Firestore Security Rules
+## 🚧 Firestore Security Rules
 
 To ensure data is only accessed by authenticated users, set up the following rules in your Firebase Console:
 

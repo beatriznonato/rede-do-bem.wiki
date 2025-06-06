@@ -86,9 +86,9 @@ For now, leave the security rules as they are. You’ll update them later, see t
 
 Click Start collection and name the collection users.
 
-<img width="380" alt="Screenshot 2025-06-06 at 22 19 32" src="https://github.com/user-attachments/assets/bf5f0b55-5a09-45e5-ae61-572d4e2afed0" />
+<img width="400" alt="Screenshot 2025-06-06 at 22 19 32" src="https://github.com/user-attachments/assets/bf5f0b55-5a09-45e5-ae61-572d4e2afed0" />
 
-<img width="380" alt="Screenshot 2025-06-06 at 22 20 20" src="https://github.com/user-attachments/assets/89033a0f-4c09-418a-a987-e4acdcd878a8" />
+<img width="400" alt="Screenshot 2025-06-06 at 22 20 20" src="https://github.com/user-attachments/assets/89033a0f-4c09-418a-a987-e4acdcd878a8" />
 
 <br></br>
 
